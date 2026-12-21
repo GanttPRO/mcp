@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ganttpro/mcp",
+  "title": "GanttPRO",
+  "description": "Official GanttPRO MCP: read and update Gantt projects, tasks, dates, dependencies and people.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ganttpro.com/mcp/",
+  "icons": [
+    {
+      "src": "https://cdn.ganttpro.com/statics/media/favicon/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ganttpro.com/mcp"
+    }
+  ]
+}
