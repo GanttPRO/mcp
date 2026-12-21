@@ -4,6 +4,8 @@
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server of [GanttPRO](https://ganttpro.com), the online Gantt chart software for project planning. Connect it to your AI assistant to ask about live project data and to change your plans from the same conversation.
 
+<img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/ganttpro-mcp.gif" width="796" alt="An AI assistant connects to GanttPRO and finds late tasks on the Gantt chart">
+
 - **Server URL:** `https://mcp.ganttpro.com/mcp`
 - **Transport:** Streamable HTTP
 - **Sign-in:** OAuth, with your GanttPRO account. No API key.
@@ -22,6 +24,8 @@ The server is hosted by GanttPRO: there is nothing to install. This repository h
 
 Then sign in to GanttPRO, choose your team and approve access.
 
+<img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/sign-in.png" width="560" alt="Connecting Claude to GanttPRO: choose a team and approve access">
+
 For clients configured with a JSON file, such as Cursor:
 
 ```json
@@ -38,6 +42,8 @@ In a company workspace, an administrator may need to add or allow the connector 
 
 ## Things to ask
 
+<img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/ask-in-chat.png" width="560" alt="A task added to a GanttPRO project from an AI chat">
+
 - Are we on track for the product launch? What is overdue?
 - What is assigned to Anna this week?
 - Draft a status report for stakeholders based on this week's progress.
@@ -45,6 +51,8 @@ In a company workspace, an administrator may need to add or allow the connector 
 - Move the beta testing deadline to next Friday.
 
 ## Access and safety
+
+<img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/permissions.png" width="49%" alt="The assistant explains what your role allows in a project"> <img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/history.png" width="49%" alt="Changes in the project History can be undone">
 
 - The assistant signs in as you and follows your role and permissions. It cannot see or change what you cannot.
 - Changes are saved in the project's History and can be undone there. Comments are posted under your name.
@@ -120,6 +128,7 @@ In a company workspace, an administrator may need to add or allow the connector 
 ## Links
 
 - [GanttPRO MCP](https://ganttpro.com/mcp/)
+- [Video: how GanttPRO MCP works](https://www.youtube.com/watch?v=KGtiVEwCCNA)
 - [Help Center](https://help.ganttpro.com/)
 - [Security](https://ganttpro.com/security/)
 - [Privacy Policy](https://ganttpro.com/privacy-policy/)
