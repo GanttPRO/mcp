@@ -134,3 +134,7 @@ In a company workspace, an administrator may need to add or allow the connector 
 - [Privacy Policy](https://ganttpro.com/privacy-policy/)
 - [Terms of Use](https://ganttpro.com/terms-of-use/)
 - Support: [support@ganttpro.com](mailto:support@ganttpro.com)
+
+## License
+
+The files in this repository are available under the [MIT License](LICENSE). The license does not cover the GanttPRO service, name and logo. Use of the service is subject to the [Terms of Use](https://ganttpro.com/terms-of-use/).
