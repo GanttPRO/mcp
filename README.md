@@ -1,6 +1,8 @@
 <img src="https://cdn.ganttpro.com/statics/media/favicon/android-chrome-512x512.png" width="96" height="96" alt="GanttPRO logo">
 
 # GanttPRO MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ganttpro-mcp-f267cfaf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ganttpro-mcp-f267cfaf)
+
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server of [GanttPRO](https://ganttpro.com), the online Gantt chart software for project planning. Connect it to your AI assistant to ask about live project data and to change your plans from the same conversation.
 
