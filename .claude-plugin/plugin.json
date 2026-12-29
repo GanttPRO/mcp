@@ -1,0 +1,23 @@
+{
+  "name": "ganttpro",
+  "version": "1.0.0",
+  "description": "Work with your GanttPRO projects: ask about dates, risks and workload, report on progress, and build or change Gantt chart plans.",
+  "author": {
+    "name": "GanttPRO",
+    "url": "https://ganttpro.com"
+  },
+  "homepage": "https://ganttpro.com/mcp/",
+  "repository": "https://github.com/GanttPRO/mcp",
+  "license": "MIT",
+  "keywords": ["project-management", "gantt-chart", "planning", "tasks", "workload"],
+  "documentationUrl": "https://ganttpro.com/mcp/",
+  "supportUrl": "https://help.ganttpro.com/",
+  "privacyPolicyUrl": "https://ganttpro.com/privacy-policy/",
+  "termsOfServiceUrl": "https://ganttpro.com/terms-of-use/",
+  "mcpServers": {
+    "ganttpro": {
+      "type": "http",
+      "url": "https://mcp.ganttpro.com/mcp"
+    }
+  }
+}
