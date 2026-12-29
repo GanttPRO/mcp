@@ -1,0 +1,10 @@
+{
+  "name": "ganttpro",
+  "version": "1.0.0",
+  "description": "Official GanttPRO extension: read and update Gantt projects, tasks, dates, dependencies and people.",
+  "mcpServers": {
+    "ganttpro": {
+      "httpUrl": "https://mcp.ganttpro.com/mcp"
+    }
+  }
+}

@@ -40,6 +40,23 @@ For clients configured with a JSON file, such as Cursor:
 
 In a company workspace, an administrator may need to add or allow the connector first.
 
+### Claude Code plugin
+
+This repository is also a Claude Code plugin. It connects the server and adds two skills:
+
+- `project-status-report` writes a status report from live project data. It only reads.
+- `build-project-plan` turns a goal or brief into a plan with stages, tasks, milestones and dependencies. It shows you the plan before creating it.
+
+The plugin runs no code on your computer. It connects only to `https://mcp.ganttpro.com/mcp`, where you sign in with your GanttPRO account.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/GanttPRO/mcp
+```
+
+The extension connects the same server and adds the same two skills.
+
 ## Things to ask
 
 <img src="https://raw.githubusercontent.com/GanttPRO/mcp/main/images/ask-in-chat.png" width="560" alt="A task added to a GanttPRO project from an AI chat">
